@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 3127194095105412796}
   - component: {fileID: 7372671206510847604}
   m_Layer: 0
-  m_Name: Cuadro Prueba
+  m_Name: Cuadro Marron
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -62,7 +62,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2926557707537190794, guid: f396e3429a4864fc2ad497cb3ce5fe2c, type: 3}
+  - {fileID: 2100000, guid: 1731d893c9f7b3c4e81c39dfb426f8db, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
