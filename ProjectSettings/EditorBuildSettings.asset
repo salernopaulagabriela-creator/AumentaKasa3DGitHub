@@ -6,11 +6,26 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Catalogo Sillas.unity
+    path: Assets/Scenes/Catalogo.unity
     guid: 9f48f2285acad884baffdf338b5f8eff
   - enabled: 1
     path: Assets/Scenes/MundoRA.unity
     guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 0
+    path: Assets/Scenes/BlankAR.unity
+    guid: 6bdce89659816455b9f906fc62d19910
+  - enabled: 1
+    path: Assets/Scenes/CatalogoCuadros.unity
+    guid: 6b87e09b63a6b3646b3ef2f9f53daf71
+  - enabled: 0
+    path: Assets/Scenes/CatalogoCuadros.unity
+    guid: 6b87e09b63a6b3646b3ef2f9f53daf71
+  - enabled: 1
+    path: Assets/Scenes/CatalogoSillas.unity
+    guid: 0019d4912e20c0740a245be22b64575f
+  - enabled: 1
+    path: Assets/Scenes/CatalogoMesas.unity
+    guid: 06cdcde19ea714f418c4c7f6b1185f7d
   m_configObjects:
     Unity.XR.WindowsMR.Settings: {fileID: 11400000, guid: 744b813df90924c169af73489b8325de,
       type: 2}
@@ -27,4 +42,6 @@ EditorBuildSettings:
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 58f40b12bbc864f3c96c6505a9a1e1e3,
       type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 6bb381a8ba31f114d9724357633b4625,
+      type: 2}
+    xr.sdk.mock-hmd.settings: {fileID: 11400000, guid: d7c971407dd17af43a45454e5e5bde36,
       type: 2}
